@@ -1,0 +1,7 @@
+Las metodologías ágiles ayudan porque dividen el trabajo en tareas pequeñas y priorizadas, así la comunidad ve avances rápidos. 
+La automatización con n8n ahorra tiempo al no tener que revisar manualmente cada reporte nuevo. 
+Canales como Telegram permiten informar de forma inmediata y coordinar al equipo sin usar datos sensibles. 
+Esto mejora la participación ciudadana porque la gente ve que su reporte es atendido rápido y con transparencia. 
+Además, al usar datos simulados en prácticas evitamos exponer información real. 
+En resumen, ágil + automatización + comunicación clara = una veeduría más organizada y confiable.
+

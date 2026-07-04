@@ -1,0 +1,14 @@
+FLUJO DE AUTOMATIZACIÓN CON n8n Y TELEGRAM
+
+Evento que activa el flujo:
+Cuando un ciudadano registra un nuevo reporte en la plataforma.
+
+Acción:
+n8n detecta el nuevo reporte y envía un mensaje a un grupo de Telegram del equipo de veeduría.
+
+Mensaje que se enviaría a Telegram:
+"Nuevo reporte registrado #ID. Tipo: [tipo de incidencia]. Barrio: [barrio]. Revisar en la plataforma."
+
+Información que NO debe enviarse por seguridad:
+Nombres completos, número de cédula, dirección exacta, teléfono, correo, claves o cualquier dato personal sensible del ciudadano.
+

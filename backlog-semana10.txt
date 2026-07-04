@@ -1,0 +1,4 @@
+1. Como ciudadano quiero registrar una denuncia con fotos y ubicación para que la comunidad pueda hacer seguimiento del caso.
+2. Como coordinador quiero recibir una alerta en Telegram cuando se registre un nuevo reporte para revisar y asignar responsable.
+3. Como veedor quiero consultar un panel de reportes para verificar el estado de avance de cada caso.
+

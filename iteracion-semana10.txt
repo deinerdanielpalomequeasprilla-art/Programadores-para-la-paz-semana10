@@ -1,0 +1,12 @@
+¿QUÉ 2 TAREAS DEL BACKLOG HARÍAS PRIMERO?
+1. Registrar una denuncia con fotos y ubicación.
+2. Enviar alerta automática a Telegram al coordinador.
+
+¿POR QUÉ SON LAS MÁS IMPORTANTES?
+Porque primero necesitamos que el ciudadano pueda reportar, y segundo que el equipo se entere rápido para atender. Sin estas dos, el resto del flujo no funciona.
+
+¿QUÉ SIGNIFICA "TERMINADO"? DEFINICIÓN DE DONE:
+- Funciona: El usuario puede completar el flujo sin errores.
+- Fue probada: Se hizo prueba con datos simulados y funciona.
+- Está documentada: El código y la historia de usuario quedaron en Git.
+
